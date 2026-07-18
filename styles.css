@@ -1,0 +1,241 @@
+@import url('https://fonts.googleapis.com/css2?family=Bowlby+One&family=Space+Grotesk:wght@400;500;700&display=swap');
+
+
+/* General Page */
+
+body {
+
+    font-family: "Space Grotesk", Arial, sans-serif;
+
+    background-color: #0b132b;
+
+    color: white;
+
+    width: 80%;
+
+    margin: auto;
+
+}
+
+
+
+/* Header */
+
+header {
+
+    background-color: #1c2541;
+
+    text-align: center;
+
+    padding: 40px;
+
+    border-radius: 20px;
+
+    letter-spacing: 2px;
+
+}
+
+
+
+header h1 {
+
+    font-family: "Bowlby One", cursive;
+
+    font-size: 65px;
+
+    color: #e0c3fc;
+
+    text-shadow: 4px 4px 0px black;
+
+    margin-bottom: 10px;
+
+    transform: rotate(-2deg);
+
+}
+
+
+
+header p {
+
+    font-family: "Space Grotesk", sans-serif;
+
+    font-size: 18px;
+
+    letter-spacing: 1px;
+
+}
+
+
+
+/* Navigation */
+
+nav {
+
+    background-color: #000;
+
+    margin-top: 15px;
+
+    border-radius: 20px;
+
+}
+
+
+
+nav ul {
+
+    list-style-type: none;
+
+    display: flex;
+
+    justify-content: center;
+
+    padding: 0;
+
+}
+
+
+
+nav li {
+
+    margin: 15px;
+
+}
+
+
+
+nav a {
+
+    font-family: "Space Grotesk", sans-serif;
+
+    color: white;
+
+    text-decoration: none;
+
+    font-size: 18px;
+
+    text-transform: uppercase;
+
+    letter-spacing: 2px;
+
+}
+
+
+
+nav a:hover {
+
+    color: #ffccff;
+
+}
+
+
+
+/* FLEX LAYOUT */
+
+main {
+
+    display: flex;
+
+    gap: 25px;
+
+    margin-top: 25px;
+
+}
+
+
+
+/* Two Columns */
+
+.leftColumn,
+.rightColumn {
+
+    background-color: #1c2541;
+
+    padding: 25px;
+
+    border-radius: 20px;
+
+    flex: 1;
+
+    box-shadow: 5px 5px 0px black;
+
+}
+
+
+
+/* Section Titles */
+
+h2 {
+
+    font-family: "Bowlby One", cursive;
+
+    font-size: 35px;
+
+    color: #e0c3fc;
+
+    letter-spacing: 1px;
+
+}
+
+
+
+/* Text */
+
+p {
+
+    line-height: 1.6;
+
+}
+
+
+
+/* Images */
+
+img {
+
+    width: 100%;
+
+    max-width: 300px;
+
+    border-radius: 15px;
+
+    display: block;
+
+    margin: auto;
+
+}
+
+
+
+/* Footer */
+
+footer {
+
+    background-color: #000;
+
+    text-align: center;
+
+    padding: 20px;
+
+    margin-top: 25px;
+
+    border-radius: 20px;
+
+}
+
+
+
+footer a {
+
+    color: #e0c3fc;
+
+    text-decoration: none;
+
+}
+
+
+
+footer a:hover {
+
+    text-decoration: underline;
+
+}
