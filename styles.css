@@ -1,241 +1,256 @@
 @import url('https://fonts.googleapis.com/css2?family=Bowlby+One&family=Space+Grotesk:wght@400;500;700&display=swap');
 
 
-/* General Page */
+/* -------------------- */
+/* General Page Styling */
+/* -------------------- */
 
 body {
-
     font-family: "Space Grotesk", Arial, sans-serif;
-
     background-color: #0b132b;
-
     color: white;
-
     width: 80%;
-
     margin: auto;
-
 }
 
 
-
-/* Header */
+/* -------- */
+/* Header   */
+/* -------- */
 
 header {
-
     background-color: #1c2541;
-
     text-align: center;
-
     padding: 40px;
-
     border-radius: 20px;
-
-    letter-spacing: 2px;
-
+    margin-top: 20px;
 }
-
-
 
 header h1 {
-
     font-family: "Bowlby One", cursive;
-
     font-size: 65px;
-
     color: #e0c3fc;
-
     text-shadow: 4px 4px 0px black;
-
-    margin-bottom: 10px;
-
     transform: rotate(-2deg);
-
+    margin-bottom: 10px;
 }
-
-
 
 header p {
-
-    font-family: "Space Grotesk", sans-serif;
-
     font-size: 18px;
-
-    letter-spacing: 1px;
-
 }
 
 
-
-/* Navigation */
+/* ------------ */
+/* Navigation   */
+/* ------------ */
 
 nav {
-
-    background-color: #000;
-
-    margin-top: 15px;
-
+    background-color: black;
     border-radius: 20px;
-
+    margin-top: 15px;
 }
-
-
 
 nav ul {
-
-    list-style-type: none;
-
+    list-style: none;
     display: flex;
-
     justify-content: center;
-
+    flex-wrap: wrap;
     padding: 0;
-
+    margin: 0;
 }
-
-
 
 nav li {
-
     margin: 15px;
-
 }
-
-
 
 nav a {
-
-    font-family: "Space Grotesk", sans-serif;
-
     color: white;
-
     text-decoration: none;
-
     font-size: 18px;
-
     text-transform: uppercase;
-
     letter-spacing: 2px;
-
 }
-
-
 
 nav a:hover {
-
     color: #ffccff;
-
 }
 
 
-
-/* FLEX LAYOUT */
+/* ------------- */
+/* Flex Layout   */
+/* ------------- */
 
 main {
-
     display: flex;
-
     gap: 25px;
-
     margin-top: 25px;
-
+    margin-bottom: 25px;
 }
-
-
-
-/* Two Columns */
 
 .leftColumn,
 .rightColumn {
-
-    background-color: #1c2541;
-
-    padding: 25px;
-
-    border-radius: 20px;
-
     flex: 1;
-
+    background-color: #1c2541;
+    padding: 25px;
+    border-radius: 20px;
     box-shadow: 5px 5px 0px black;
-
 }
 
 
-
-/* Section Titles */
+/* -------- */
+/* Headings */
+/* -------- */
 
 h2 {
-
     font-family: "Bowlby One", cursive;
-
-    font-size: 35px;
-
     color: #e0c3fc;
+    font-size: 34px;
+}
 
-    letter-spacing: 1px;
-
+h3 {
+    font-family: "Bowlby One", cursive;
+    color: #ffccff;
+    text-align: center;
+    text-shadow: 2px 2px black;
+    font-size: 24px;
 }
 
 
-
-/* Text */
+/* ------ */
+/* Text   */
+/* ------ */
 
 p {
-
     line-height: 1.6;
+}
 
+ul {
+    line-height: 1.8;
 }
 
 
-
-/* Images */
+/* ------- */
+/* Images  */
+/* ------- */
 
 img {
-
     width: 100%;
-
     max-width: 300px;
-
-    border-radius: 15px;
-
     display: block;
-
-    margin: auto;
-
+    margin: 15px auto;
+    border-radius: 15px;
 }
 
 
+/* ---------------- */
+/* Gallery Styling  */
+/* ---------------- */
 
-/* Footer */
+div.gallery {
+    margin: 10px;
+    border: 1px solid #555;
+    float: left;
+    width: 180px;
+    background-color: #23345d;
+    border-radius: 10px;
+}
+
+div.gallery:hover {
+    border: 2px solid #ffccff;
+}
+
+div.gallery img {
+    width: 100%;
+    height: auto;
+    border-radius: 8px;
+}
+
+div.desc {
+    padding: 10px;
+    text-align: center;
+}
+
+
+/* ------------- */
+/* Contact Form  */
+/* ------------- */
+
+form {
+    display: flex;
+    flex-direction: column;
+}
+
+label {
+    margin-top: 10px;
+    margin-bottom: 5px;
+    font-weight: bold;
+}
+
+input,
+textarea {
+    padding: 10px;
+    border-radius: 8px;
+    border: 1px solid #888;
+    margin-bottom: 10px;
+    font-family: "Space Grotesk", Arial, sans-serif;
+}
+
+input[type="submit"],
+input[type="reset"] {
+    background-color: #e0c3fc;
+    color: black;
+    border: none;
+    cursor: pointer;
+    font-weight: bold;
+    margin-top: 10px;
+}
+
+input[type="submit"]:hover,
+input[type="reset"]:hover {
+    background-color: #ffccff;
+}
+
+
+/* -------- */
+/* Footer   */
+/* -------- */
 
 footer {
-
-    background-color: #000;
-
+    background-color: black;
     text-align: center;
-
     padding: 20px;
-
-    margin-top: 25px;
-
     border-radius: 20px;
-
+    margin-bottom: 20px;
 }
-
-
 
 footer a {
-
     color: #e0c3fc;
-
     text-decoration: none;
+}
 
+footer a:hover {
+    text-decoration: underline;
 }
 
 
+/* ---------------- */
+/* Responsive Design */
+/* ---------------- */
 
-footer a:hover {
+@media (max-width: 768px) {
 
-    text-decoration: underline;
+    main {
+        flex-direction: column;
+    }
+
+    nav ul {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    div.gallery {
+        float: none;
+        margin: 15px auto;
+    }
 
 }
