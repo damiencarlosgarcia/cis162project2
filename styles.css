@@ -97,6 +97,15 @@ main {
 }
 
 
+/* Gallery flex layout */
+
+.rightColumn:has(.gallery) {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+}
+
+
 /* -------- */
 /* Headings */
 /* -------- */
@@ -142,6 +151,16 @@ img {
 }
 
 
+/* Bootstrap Card Fix */
+
+.card-img-top {
+    width: 100%;
+    max-width: none;
+    margin: 0;
+    border-radius: 0;
+}
+
+
 /* ---------------- */
 /* Gallery Styling  */
 /* ---------------- */
@@ -149,7 +168,6 @@ img {
 div.gallery {
     margin: 10px;
     border: 1px solid #555;
-    float: left;
     width: 180px;
     background-color: #23345d;
     border-radius: 10px;
@@ -249,7 +267,6 @@ footer a:hover {
     }
 
     div.gallery {
-        float: none;
         margin: 15px auto;
     }
 
